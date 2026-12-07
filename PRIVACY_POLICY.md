@@ -1,6 +1,6 @@
 # Privacy Policy — BelleBook
 
-**Last updated:** December 1, 2026
+**Last updated:** December 7, 2026
 
 **Developer:** Gabriel Egea — EgeaINC
 
@@ -59,7 +59,7 @@ When you dictate an appointment, the app uses your device's speech recognition s
 
 | Permission | Purpose |
 |---|---|
-| **Contacts** | Optional. To import contacts from your phone's address book |
+| **Contacts** | Optional. To import contacts from your phone's address book and, before opening WhatsApp, to check whether a client's number has WhatsApp. They never leave your phone |
 | **Microphone** | Optional. For voice appointment input |
 | **Notifications and alarms** | Optional. For appointment reminders |
 | **Biometric** | Optional. To lock the app with fingerprint or face recognition |
@@ -75,6 +75,8 @@ If you subscribe to BelleBook PRO, the payment is processed by Google Play. We d
 
 ### WhatsApp
 BelleBook can open WhatsApp with a pre-filled message, for example an appointment reminder or a birthday greeting. This is done through Android's standard intent system: BelleBook does not access your WhatsApp data or send messages automatically.
+
+If you allowed Contacts, before opening WhatsApp BelleBook looks in your phone's contacts to see whether the client's number has WhatsApp, and warns you if it does not. This check happens on your phone: nothing is sent anywhere.
 
 ## Data Sharing
 
@@ -112,7 +114,7 @@ Or contact the developer:
 
 # Política de privacidad — BelleBook
 
-**Última actualización:** 1 de diciembre de 2026
+**Última actualización:** 7 de diciembre de 2026
 
 **Desarrollador:** Gabriel Egea — EgeaINC
 
@@ -171,7 +173,7 @@ Cuando dictás un turno, la app usa el servicio de reconocimiento de voz de tu t
 
 | Permiso | Para qué |
 |---|---|
-| **Contactos** | Opcional. Para importar contactos del teléfono |
+| **Contactos** | Opcional. Para importar contactos del teléfono y, antes de abrir WhatsApp, ver si el número del cliente tiene WhatsApp. No salen del teléfono |
 | **Micrófono** | Opcional. Para cargar turnos por voz |
 | **Notificaciones y alarmas** | Opcional. Para los recordatorios de turnos |
 | **Biometría** | Opcional. Para bloquear la app con huella o rostro |
@@ -187,6 +189,8 @@ Si te suscribís a BelleBook PRO, el pago lo procesa Google Play. No tenemos acc
 
 ### WhatsApp
 BelleBook puede abrir WhatsApp con un mensaje ya armado, por ejemplo un recordatorio de turno o un saludo de cumpleaños. No accedemos a tus datos de WhatsApp ni enviamos mensajes automáticamente.
+
+Si permitiste Contactos, antes de abrir WhatsApp BelleBook mira en los contactos del teléfono si el número del cliente tiene WhatsApp, y te avisa si no lo tiene. Eso se hace en tu teléfono: no se envía nada a ningún lado.
 
 ## Compartir datos
 
