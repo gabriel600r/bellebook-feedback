@@ -1,5 +1,14 @@
 # What's new in BelleBook
 
+## 0.19.0 — December 2026
+**Prepaid packages**
+
+- With PRO, in More › Packages you set up your packages: which services they include, how many times and until when.
+- You sell them from the client's page, in full or in parts: what's left to pay shows in “Owe”.
+- When booking, what the package includes isn't charged, and the agenda shows how many are used: “3 of 4”.
+- If they let you know they're not coming, you decide whether to let it go or count it.
+- New in More › Loyalty card: turn it on and completing each appointment opens WhatsApp with the client's card ready to send.
+
 ## 0.18.0 — December 2026
 **Send me your ideas**
 

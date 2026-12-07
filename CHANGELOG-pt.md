@@ -1,5 +1,14 @@
 # Novidades do BelleBook
 
+## 0.19.0 — dezembro 2026
+**Pacotes pré-pagos**
+
+- Com PRO, em Mais › Pacotes você monta seus pacotes: quais serviços incluem, quantas vezes e até quando valem.
+- Você vende pela ficha do cliente, inteiros ou em partes: o que falta pagar fica em «Devem».
+- Ao agendar, o que o pacote inclui não é cobrado, e a agenda mostra quantos já usou: «3 de 4».
+- Se avisar que não vem, você decide se perdoa a falta ou se conta.
+- Novo em Mais › Cartão fidelidade: se ativar, ao concluir cada agendamento o WhatsApp abre com o cartão do cliente pronto para enviar.
+
 ## 0.18.0 — dezembro 2026
 **Me mande suas ideias**
 

@@ -1,5 +1,14 @@
 # Novedades de BelleBook
 
+## 0.19.0 — diciembre 2026
+**Paquetes prepagos**
+
+- Con PRO, en Más › Paquetes armás tus paquetes: qué servicios traen, cuántas veces y hasta cuándo valen.
+- Los vendés desde la ficha del cliente, enteros o en partes: lo que falta pagar queda en «Deben».
+- Al agendar, lo que trae el paquete no se cobra, y la agenda te dice cuántos lleva: «3 de 4».
+- Si avisa que no viene, decidís vos si le perdonás la falta o se la contás.
+- Nuevo en Más › Tarjeta de fidelidad: si lo prendés, al completar cada turno se abre WhatsApp con la tarjeta del cliente lista para enviar.
+
 ## 0.18.0 — diciembre 2026
 **Mandame tus ideas**
 
