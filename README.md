@@ -51,6 +51,14 @@ Definí tus servicios con precios y duración, y mirá tus ganancias diarias y m
 
 Cada turno tiene registro de recordatorios enviados, reprogramaciones y cancelaciones. Todo documentado.
 
+## 💵 CAJA
+
+Lo que entró, lo que gastaste y lo que te quedó, por semana, mes o año. Anotá tus gastos (alquiler, insumos, servicios), mirá los movimientos y, con PRO, cerrá la caja del día y calculá la comisión de cada profesional.
+
+## 📦 STOCK
+
+Tus insumos y productos, cuánto hay de cada uno y un aviso en el teléfono cuando algo se está acabando. Con PRO, cada servicio descuenta solo lo que gasta.
+
 ## 🔒 SEGURIDAD BIOMÉTRICA
 
 Protegé tu información con huella dactilar o reconocimiento facial.
