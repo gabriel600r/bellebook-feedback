@@ -51,6 +51,14 @@ Configura i tuoi servizi con prezzi e durata e visualizza i guadagni giornalieri
 
 Ogni appuntamento registra promemoria inviati, riprogrammazioni e cancellazioni.
 
+## 💵 CASSA
+
+Quello che è entrato, quello che hai speso e quello che è rimasto, per settimana, mese o anno. Annota le spese (affitto, forniture, bollette), guarda i movimenti e, con PRO, chiudi la cassa del giorno e calcola la provvigione di ogni professionista.
+
+## 📦 MAGAZZINO
+
+Le tue forniture e i tuoi prodotti, quanti ce ne sono e un avviso sul telefono quando qualcosa sta finendo. Con PRO, ogni servizio scala da solo quello che consuma.
+
 ## 🔒 SICUREZZA BIOMETRICA
 
 Proteggi i tuoi dati con impronta digitale o riconoscimento facciale.
