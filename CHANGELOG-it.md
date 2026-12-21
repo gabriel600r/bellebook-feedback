@@ -1,5 +1,15 @@
 # Novità di BelleBook
 
+## 0.22.0 — dicembre 2026
+**La tua Cassa e il tuo Magazzino**
+
+- Cassa: quello che è entrato, quello che hai speso e quello che è rimasto, per settimana, mese o anno. In Altro › Cassa.
+- Magazzino: le tue forniture e i tuoi prodotti, con un avviso sul telefono quando qualcosa sta finendo. In Altro › Magazzino.
+- Orari liberi ogni 15, 20, 30, 40, 45 o 60 minuti, del locale o di ogni professionista, e anche appena finisce ogni appuntamento.
+- Statistiche per professionista: quanto ha incassato ognuno.
+- Usa dal computer: l'agenda per ore, e le prenotazioni online da confermare o rifiutare da lì (PRO).
+- Apri sul mese: se preferisci, l'app si apre sul calendario del mese. In Altro.
+
 ## 0.21.0 — dicembre 2026
 **I tuoi clienti ora prenotano da soli** (PRO)
 
