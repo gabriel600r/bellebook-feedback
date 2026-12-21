@@ -1,5 +1,15 @@
 # Novidades do BelleBook
 
+## 0.22.0 — dezembro 2026
+**Seu Caixa e seu Estoque**
+
+- Caixa: o que entrou, o que você gastou e o que sobrou, por semana, mês ou ano. Em Mais › Caixa.
+- Estoque: seus insumos e produtos, com um aviso no celular quando algo estiver acabando. Em Mais › Estoque.
+- Horários livres a cada 15, 20, 30, 40, 45 ou 60 minutos, do local ou de cada profissional, e também logo ao terminar cada agendamento.
+- Métricas por profissional: o que cada um recebeu.
+- Usar no computador: a agenda por horas, e as reservas online para confirmar ou recusar por ali (PRO).
+- Abrir no mês: se preferir, o app abre no calendário do mês. Em Mais.
+
 ## 0.21.0 — dezembro 2026
 **Seus clientes agora agendam sozinhos** (PRO)
 
