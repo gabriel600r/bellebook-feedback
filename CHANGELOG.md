@@ -1,5 +1,15 @@
 # Novedades de BelleBook
 
+## 0.22.0 — diciembre 2026
+**Tu Caja y tu Stock**
+
+- Caja: lo que entró, lo que gastaste y lo que te quedó, por semana, mes o año. En Más › Caja.
+- Stock: tus insumos y productos, con un aviso en el teléfono cuando algo se está acabando. En Más › Stock.
+- Horarios libres cada 15, 20, 30, 40, 45 o 60 minutos, del local o de cada profesional, y también justo al terminar cada turno.
+- Métricas por profesional: lo que cobró cada uno.
+- Usar en la computadora: la agenda por horas, y las reservas online para confirmar o rechazar desde ahí (PRO).
+- Abrir en el mes: si preferís, la app arranca en el calendario del mes. En Más.
+
 ## 0.21.0 — diciembre 2026
 **Tus clientes ahora reservan solos** (PRO)
 
