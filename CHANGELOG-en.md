@@ -1,5 +1,15 @@
 # What's new in BelleBook
 
+## 0.22.0 — December 2026
+**Your Cash and Stock**
+
+- Cash: what came in, what you spent and what was left, by week, month or year. In More › Cash.
+- Stock: your supplies and products, with a notice on your phone when something is running out. In More › Stock.
+- Free times every 15, 20, 30, 40, 45 or 60 minutes, for the business or each professional, and also right when each appointment ends.
+- Metrics by professional: what each one charged.
+- Use on your computer: the agenda by the hour, and online bookings to confirm or decline from there (PRO).
+- Open on the month: if you prefer, the app starts on the month's calendar. In More.
+
 ## 0.21.0 — December 2026
 **Your clients now book on their own** (PRO)
 
