@@ -51,6 +51,14 @@ Configure serviços com preços e duração e visualize seus ganhos diários e m
 
 Cada agendamento tem registro de lembretes, reagendamentos e cancelamentos.
 
+## 💵 CAIXA
+
+O que entrou, o que você gastou e o que sobrou, por semana, mês ou ano. Anote as despesas (aluguel, insumos, contas), veja as movimentações e, com o PRO, feche o caixa do dia e calcule a comissão de cada profissional.
+
+## 📦 ESTOQUE
+
+Seus insumos e produtos, quanto tem de cada um e um aviso no celular quando algo estiver acabando. Com o PRO, cada serviço desconta sozinho o que gasta.
+
 ## 🔒 SEGURANÇA BIOMÉTRICA
 
 Proteja suas informações com impressão digital ou reconhecimento facial.
