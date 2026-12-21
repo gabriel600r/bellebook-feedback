@@ -51,6 +51,14 @@ Set up services with prices and durations, and see your daily and monthly earnin
 
 Every appointment logs reminders sent, reschedules, and cancellations. Always documented.
 
+## 💵 CASH
+
+What came in, what you spent and what was left, by week, month or year. Note your expenses (rent, supplies, bills), see every movement and, with PRO, close the day's cash and work out each professional's commission.
+
+## 📦 STOCK
+
+Your supplies and products, how many of each, and a notice on your phone when something is running out. With PRO, each service takes what it uses by itself.
+
 ## 🔒 BIOMETRIC SECURITY
 
 Protect your data with fingerprint or facial recognition.
